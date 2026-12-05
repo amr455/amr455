@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:151515,100:FF9900&height=200&section=header&text=Amr%20Rabie&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20Football%20Analytics&descAlignY=60&descSize=18"/>
+</p>
+
 # 💫 About Me:
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FF9900&center=true&vCenter=true&width=700&lines=Junior+Data+Analyst;Python+%7C+SQL+%7C+Power+BI;Football+Data+Analytics+Enthusiast;Turning+Data+Into+Insights" />
@@ -31,17 +35,6 @@ data analyst <br>NTI Trainee <br>internship @brainwave matrix <br>
 
 
 
-
-## Featured Projects
-
-<p align="center">
-  <a href="YOUR_AMAZON_REPO_LINK">
-    <img src="https://img.shields.io/badge/Amazon%20Sales-FF9900?style=for-the-badge&logo=amazon&logoColor=black"/>
-  </a>
-  <a href="YOUR_BOURNEMOUTH_REPO_LINK">
-    <img src="https://img.shields.io/badge/Football%20Analytics-232F3E?style=for-the-badge&logo=football&logoColor=white"/>
-  </a>
-</p>
 
 
 
