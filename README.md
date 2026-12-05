@@ -1,9 +1,9 @@
 # 💫 About Me:
-data analyst <br>NTI Trainee <br>internship @brainwave matrix <br>
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FF9900&center=true&vCenter=true&width=700&lines=Junior+Data+Analyst;Python+%7C+SQL+%7C+Power+BI;Football+Data+Analytics+Enthusiast;Turning+Data+Into+Insights" />
 </p>
+
+data analyst <br>NTI Trainee <br>internship @brainwave matrix <br>
 
 
 ## 🌐 Socials:
