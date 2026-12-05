@@ -32,14 +32,13 @@ data analyst <br>NTI Trainee <br>internship @brainwave matrix <br>
 
 
 
+## Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/amr455/amr455/output/github-contribution-grid-snake-dark.svg" />
+</p>
 
 
 
 
 
-
-
-
-
-
-## Gi
