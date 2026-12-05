@@ -32,13 +32,16 @@ data analyst <br>NTI Trainee <br>internship @brainwave matrix <br>
 
 
 
-## Contribution Activity
+## Featured Projects
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/amr455/amr455/output/github-contribution-grid-snake-dark.svg" />
+  <a href="YOUR_AMAZON_REPO_LINK">
+    <img src="https://img.shields.io/badge/Amazon%20Sales-FF9900?style=for-the-badge&logo=amazon&logoColor=black"/>
+  </a>
+  <a href="YOUR_BOURNEMOUTH_REPO_LINK">
+    <img src="https://img.shields.io/badge/Football%20Analytics-232F3E?style=for-the-badge&logo=football&logoColor=white"/>
+  </a>
 </p>
-
-
 
 
 
