@@ -13,11 +13,11 @@ data analyst <br>NTI Trainee <br>internship @brainwave matrix <br>
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&include_all_commits=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amr455&show_icons=true&theme=dark&include_all_commits=true&count_private=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark&ring=FF9900&fire=FF9900&currStreakLabel=FF9900)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark&langs_count=8)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amr455&layout=compact&theme=dark&langs_count=8)
 
 </div>
 
