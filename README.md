@@ -36,5 +36,7 @@ data analyst <br>NTI Trainee <br>internship @brainwave matrix <br>
 
 
 
-
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9900,100:151515&height=120&section=footer"/>
+</p>
 
